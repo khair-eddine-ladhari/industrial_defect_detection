@@ -1,0 +1,23 @@
+# Virtual environments and Python caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Download the dataset separately under its original license.
+/dataset/
+
+# Generated results, checkpoints, and experiment exports.
+/results/
+*_checkpoint*.json
+*_results.csv
+*_errors.csv
+scale_fusion_decisions.csv
+
+# Local settings
+.vscode/
+.idea/
+.env
+.DS_Store
+Thumbs.db

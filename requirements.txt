@@ -1,0 +1,7 @@
+# Direct dependencies tested in Python 3.13.5 (Linux).
+# If your Windows environment already reproduces the reported results,
+# keep it unchanged and record its installed versions before upgrading.
+numpy==2.3.5
+scipy==1.17.0
+scikit-image==0.26.0
+matplotlib==3.10.8
